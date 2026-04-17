@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="public/predcone.gif" alt="Animated GIF description" width="350">
+</p>
+
+---
+
 # Prediction Cone
 
 Geometric cursor-intent logic for nested menus.
@@ -5,10 +11,6 @@ Geometric cursor-intent logic for nested menus.
 ## Overview
 
 A React component demonstrating intelligent menu hover behavior using triangle geometry. Predicts user intent when moving between nested menu items by maintaining a safe zone — hover over it without the menu closing.
-
-## Demo
-
-[Demo GIF](public/predcone.gif)
 
 ## Features
 
